@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/*.xlsx
+data/*.lock
+data/uploads/*
+data/processed/*
+models/*
+reports/excel/*
+reports/pdf/*
+backups/*
